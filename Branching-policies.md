@@ -40,9 +40,6 @@ For the development of this project, a branching strategy based on a modified ve
    - They originate from `develop` and are merged back into `develop` once the feature is complete.  
    - Feature branch names should reflect the specific functionality being developed.
 
-4. **Meeting Minutes Branch (`actas`)**:  
-   - This branch originates from `main` and is used to store all meeting minutes.
-
 ---
 
 # **Conflict Resolution Process**
