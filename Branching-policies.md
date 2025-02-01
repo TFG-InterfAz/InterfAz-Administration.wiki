@@ -27,11 +27,11 @@ Each commit should contain the following structural elements to communicate inte
 
 For the development of this project, a branching strategy based on a modified version of **Gitflow** will be followed. This strategy employs a fixed set of branches to manage different aspects of the development workflow, ensuring that features, releases, and fixes are handled in an organized and consistent manner. The branch structure includes:
 
-1. **Main Branch** (formerly known as `master`):  
+1. **`main` Branch**:  
    - This is the primary branch containing the project's release history.  
    - It should always be in a stable state and ready for production.
 
-2. **Develop Branch**:  
+2. **`develop` Branch**:  
    - This branch integrates new features being developed for the next release.  
    - It contains the latest development state. Once ready for release, changes in `develop` are merged into `main` and tagged with a version.
 
